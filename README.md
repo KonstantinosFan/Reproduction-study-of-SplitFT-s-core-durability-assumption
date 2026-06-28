@@ -44,3 +44,9 @@ without the full NCL infrastructure due to an undisclosed
 dependency on the eRPC library, which requires physical 
 RDMA hardware. This Python implementation serves as an 
 equivalent standalone alternative.
+
+##About
+
+This repository contains the artifact for a reproduction 
+project completed as part of CS590.45: Modern Topics on 
+Scalable Storage Systems.
