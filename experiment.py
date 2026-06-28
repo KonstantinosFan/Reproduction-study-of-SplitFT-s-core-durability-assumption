@@ -49,7 +49,6 @@ value_sizes = [100, 512, 1024, 4096, 10240, 51200, 102400]
 results = {}
 
 print("SplitFT Reproduction Experiment")
-print("================================")
 print("Testing strong vs weak SQLite performance across value sizes")
 print()
 
@@ -75,4 +74,4 @@ for size in value_sizes:
 with open('results.json', 'w') as f:
     json.dump(results, f, indent=2)
 
-print("Done. Results saved to results.json")
+print("Results to results.json")
