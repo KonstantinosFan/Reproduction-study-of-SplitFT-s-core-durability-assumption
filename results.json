@@ -1,0 +1,51 @@
+{
+  "100": {
+    "strong_throughput": 2789.53,
+    "weak_throughput": 205754.43,
+    "strong_latency": 0.3585,
+    "weak_latency": 0.0049,
+    "gap": 73.76
+  },
+  "512": {
+    "strong_throughput": 4459.47,
+    "weak_throughput": 192249.35,
+    "strong_latency": 0.2242,
+    "weak_latency": 0.0052,
+    "gap": 43.11
+  },
+  "1024": {
+    "strong_throughput": 4565.38,
+    "weak_throughput": 170050.84,
+    "strong_latency": 0.219,
+    "weak_latency": 0.0059,
+    "gap": 37.25
+  },
+  "4096": {
+    "strong_throughput": 5255.22,
+    "weak_throughput": 115326.35,
+    "strong_latency": 0.1903,
+    "weak_latency": 0.0087,
+    "gap": 21.95
+  },
+  "10240": {
+    "strong_throughput": 6969.45,
+    "weak_throughput": 75186.95,
+    "strong_latency": 0.1435,
+    "weak_latency": 0.0133,
+    "gap": 10.79
+  },
+  "51200": {
+    "strong_throughput": 5656.48,
+    "weak_throughput": 28952.19,
+    "strong_latency": 0.1768,
+    "weak_latency": 0.0345,
+    "gap": 5.12
+  },
+  "102400": {
+    "strong_throughput": 4149.74,
+    "weak_throughput": 15744.5,
+    "strong_latency": 0.241,
+    "weak_latency": 0.0635,
+    "gap": 3.79
+  }
+}
